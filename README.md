@@ -26,4 +26,4 @@
 Ready to start automated grid trading? Head over to the releases page to download the latest version of the bot and get started.
 
 [-> Download Latest Release](../../releases)
-                                      
+                                       
